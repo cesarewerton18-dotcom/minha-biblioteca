@@ -1,0 +1,60 @@
+/* Base: cores, fontes e reset */
+:root {
+  --paper: #f3ece0;
+  --card: #fffaf1;
+  --sand: #e3d5bb;
+  --line: #d6c5a6;
+  --oak: #a07a52;
+  --walnut: #6b4430;
+  --espresso: #33221a;
+  --muted: #7a6654;
+  --moss: #4f6040;
+  --amber: #96651d;
+  --slate: #4c5f6d;
+  --danger: #8f3a2e;
+
+  --font-title: "Spectral", Georgia, "Times New Roman", serif;
+  --font-body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--espresso);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--oak);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
