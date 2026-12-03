@@ -1,0 +1,15 @@
+# Dependências
+node_modules
+
+# Build
+dist
+
+# Chaves secretas: NUNCA enviar para o GitHub
+.env
+.env.*
+!.env.example
+
+# Logs e arquivos do sistema
+*.log
+.DS_Store
+.vscode
