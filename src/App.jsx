@@ -5,7 +5,7 @@ import Stats from "./components/Stats";
 import BookCard from "./components/BookCard";
 import BookForm from "./components/BookForm";
 
-// Remove acentos e maiúsculas para a pesquisa ser mais amigável
+
 const normalize = (text = "") =>
   text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
@@ -23,7 +23,7 @@ export default function App() {
   const [formError, setFormError] = useState("");
   const [deletingId, setDeletingId] = useState(null);
 
-  // GET: carrega os livros do Back4App assim que o app abre
+ 
   async function loadBooks() {
     setLoading(true);
     setError("");
@@ -44,7 +44,7 @@ export default function App() {
     }
   }, []);
 
-  // Pesquisa (título ou autor) + filtro por status
+  
   const visibleBooks = useMemo(() => {
     const term = normalize(search.trim());
     return books.filter((book) => {
@@ -73,7 +73,7 @@ export default function App() {
     setFormError("");
   }
 
-  // POST (novo livro) ou PUT (edição)
+  
   async function handleSave(data) {
     setSaving(true);
     setFormError("");
@@ -95,7 +95,7 @@ export default function App() {
     }
   }
 
-  // DELETE: apaga no Back4App e só depois tira da tela
+ 
   async function handleDelete(book) {
     if (!window.confirm(`Excluir "${book.titulo}" da sua biblioteca?`)) return;
     setDeletingId(book.objectId);

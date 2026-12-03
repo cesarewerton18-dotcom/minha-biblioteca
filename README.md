@@ -2,7 +2,7 @@
 
 Aplicativo web para organizar minha coleção pessoal de livros e acompanhar o andamento das leituras. Projeto acadêmico desenvolvido com React + Vite e integrado ao Back4App.
 
-**Link publicado (Vercel):** _cole aqui o link depois de publicar_
+ https://minha-biblioteca-blue.vercel.app/
 
 ## Funcionalidades
 

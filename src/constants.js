@@ -1,4 +1,3 @@
-// Os três status exigidos pelo professor (o texto salvo no Back4App é exatamente este)
 export const STATUS_QUERO_LER = "Quero ler";
 export const STATUS_LENDO = "Lendo";
 export const STATUS_CONCLUIDO = "Concluído";
